@@ -13,7 +13,7 @@
     <div class="col-md-3">
         <div class="small-box bg-danger">
             <div class="inner">
-                <h3>0</h3>
+                <h3>{{ $jumlahKasus }}</h3>
                 <p>Kasus</p>
             </div>
             <div class="icon">
@@ -25,7 +25,7 @@
     <div class="col-md-3">
         <div class="small-box bg-primary">
             <div class="inner">
-                <h3>0</h3>
+                <h3>{{ $jumlahAlternatif }}</h3>
                 <p>Alternatif</p>
             </div>
             <div class="icon">
@@ -37,7 +37,7 @@
     <div class="col-md-3">
         <div class="small-box bg-success">
             <div class="inner">
-                <h3>0</h3>
+                <h3>{{ $jumlahKriteria }}</h3>
                 <p>Kriteria</p>
             </div>
             <div class="icon">
@@ -49,7 +49,7 @@
     <div class="col-md-3">
         <div class="small-box bg-warning">
             <div class="inner">
-                <h3>0</h3>
+                <h3>{{ $jumlahPenilaian }}</h3>
                 <p>Penilaian</p>
             </div>
             <div class="icon">
